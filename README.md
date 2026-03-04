@@ -6,6 +6,10 @@
 
 ## 版本说明
 
+**V2.0.2, 2025.12.30**
+
+1、修复模型库703警告问题
+
 **V2.0.1, 2024.06.30**
 
 1、适配Modelica4.0.0.TY.1，由依赖标准库Modelica3.2.3改为依赖Modelica4.0.0.TY.1
@@ -29,4 +33,4 @@
 
 
 [申请]:<https://tongyuan.cc/license>
-[苏州同元软控技术有限公司]: <https://tongyuan.cc>
+[苏州同元软控技术股份有限公司]: <https://tongyuan.cc>
